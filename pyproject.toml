@@ -1,0 +1,25 @@
+[project]
+name = "assignment-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Lydutuan", email = "s4130466@rmit.edu.vn" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "argon2-cffi>=25.1.0",
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "nh3>=0.3.8",
+    "pytest>=9.2.0",
+    "python-multipart>=0.0.34",
+    "uvicorn>=0.54.0",
+]
+
+[project.scripts]
+assignment-2 = "assignment_2:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+security_events.jsonl
+.DS_Store
